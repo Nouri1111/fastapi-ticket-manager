@@ -4,7 +4,7 @@
 This project is a FastAPI-based backend application for managing tickets. It includes features such as creating, updating, listing, and closing tickets. The application follows a clean, layered architecture and uses SQLite as the default database.
 
 ## Features
-- **Endpoints**:
+- **Endpoints**:"ee"
   - `POST /tickets/`: Create a new ticket.
   - `GET /tickets/`: List all tickets.
   - `GET /tickets/{ticket_id}`: Retrieve a ticket by ID.
