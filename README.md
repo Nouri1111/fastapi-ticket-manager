@@ -5,7 +5,7 @@ This project is a FastAPI-based backend application for managing tickets. It inc
 
 ## Features
 - **Endpoints**:
-  - `POST /tickets/`: Create a new ticket.
+  - `POST /tickets/`: Create a new ticket." "
   - `GET /tickets/`: List all tickets.
   - `GET /tickets/{ticket_id}`: Retrieve a ticket by ID.
   - `PUT /tickets/{ticket_id}`: Update a ticket.
